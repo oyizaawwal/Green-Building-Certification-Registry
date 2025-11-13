@@ -1,0 +1,11 @@
+[project]
+name = "green-building"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.certification]
+path = "contracts/certification.clar"
+depends_on = []
